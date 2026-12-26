@@ -14,7 +14,7 @@
 class Developer:
     name = "Fall Mohamed"
     username = "Mohamed-Fall230"
-    role = "Full Stack Developer"
+    role = "Developer frontend "
     location = "Casablanca, Morocco"
     school = "IFIAG Casablanca"
     passion = ["Programming", "Technology", "Innovation"]
